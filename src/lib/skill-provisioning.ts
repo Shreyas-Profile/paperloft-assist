@@ -33,8 +33,8 @@ const SKILL_ENDPOINTS: Record<string, SkillEndpoint> = {
   },
   tor_mcp: {
     skillId: "tor_mcp",
-    provisionUrl: "https://tor.globalion.in/api/platform/provision-user",
-    grantUrl: "https://tor.globalion.in/api/platform/grant-credits",
+    provisionUrl: "https://tor.paperloft.uk/api/platform/provision-user",
+    grantUrl: "https://tor.paperloft.uk/api/platform/grant-credits",
     sharedSecretEnv: "TOR_MCP_PLATFORM_SECRET",
   },
   email_mcp: {
