@@ -1,14 +1,14 @@
 // Paperloft-side wrapper around globalion/email-mcp.
 // Same aggregator pattern as hosted-docs.ts: per-user provisioned keys stored
 // in SkillConnection. First OAuth is a separate step — user must visit
-// email.regiq.in and grant Gmail access — but the API key is minted by
+// email.paperloft.uk and grant Gmail access — but the API key is minted by
 // Paperloft on toggle and stored just like docs.
 
 import { tool } from "ai";
 import { z } from "zod";
 import { getSkillConnection } from "./skill-provisioning";
 
-const EMAIL_MCP_URL = process.env.EMAIL_MCP_URL ?? "https://email.regiq.in/api/mcp";
+const EMAIL_MCP_URL = process.env.EMAIL_MCP_URL ?? "https://email.paperloft.uk/api/mcp";
 
 interface McpEnvelope<T> {
   jsonrpc: "2.0";
@@ -48,7 +48,7 @@ async function callEmailTool(apiKey: string, name: string, args: Record<string, 
     // as an actionable hint rather than a raw MCP string.
     if (/sign in|not connected|oauth|gmail api/i.test(msg)) {
       throw new Error(
-        "Gmail isn't connected for this account yet. Finish sign-in at https://email.regiq.in — that grants Paperloft permission to send/read on your behalf.",
+        "Gmail isn't connected for this account yet. Finish sign-in at https://email.paperloft.uk — that grants Paperloft permission to send/read on your behalf.",
       );
     }
     throw new Error(msg);

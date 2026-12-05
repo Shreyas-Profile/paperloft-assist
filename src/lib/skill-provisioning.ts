@@ -27,8 +27,8 @@ interface SkillEndpoint {
 const SKILL_ENDPOINTS: Record<string, SkillEndpoint> = {
   docs_mcp: {
     skillId: "docs_mcp",
-    provisionUrl: "https://docs.globalion.in/api/platform/provision-user",
-    grantUrl: "https://docs.globalion.in/api/platform/grant-credits",
+    provisionUrl: "https://docs.paperloft.uk/api/platform/provision-user",
+    grantUrl: "https://docs.paperloft.uk/api/platform/grant-credits",
     sharedSecretEnv: "DOCS_MCP_PLATFORM_SECRET",
   },
   tor_mcp: {
@@ -39,8 +39,8 @@ const SKILL_ENDPOINTS: Record<string, SkillEndpoint> = {
   },
   email_mcp: {
     skillId: "email_mcp",
-    provisionUrl: "https://email.regiq.in/api/platform/provision-user",
-    grantUrl: "https://email.regiq.in/api/platform/grant-credits",
+    provisionUrl: "https://email.paperloft.uk/api/platform/provision-user",
+    grantUrl: "https://email.paperloft.uk/api/platform/grant-credits",
     sharedSecretEnv: "EMAIL_MCP_PLATFORM_SECRET",
   },
 };

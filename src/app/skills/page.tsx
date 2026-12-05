@@ -39,7 +39,7 @@ const SKILLS: SkillEntry[] = [
     name: "ProjectDoc",
     category: "External MCP · Globalion",
     description:
-      "Turn any project brief into a full docs pack in ~30 seconds: project plan (vision, success criteria, milestones, team, risks), user flows (personas + happy/unhappy paths), technical architecture (stack, data model, integrations, ASCII diagram), and a cost report (manual vs Nova+BuildOps in ₹). No account needed — powered by projectdoc.globalion.in.",
+      "Turn any project brief into a full docs pack in ~30 seconds: project plan (vision, success criteria, milestones, team, risks), user flows (personas + happy/unhappy paths), technical architecture (stack, data model, integrations, ASCII diagram), and a cost report (manual vs Nova+BuildOps in ₹). No account needed — powered by projectdoc.paperloft.uk.",
     price: "Free",
     needs: "Google sign-in",
     publisher: "Globalion (Shreyas)",
@@ -49,7 +49,7 @@ const SKILLS: SkillEntry[] = [
     name: "Docs (RAG)",
     category: "External MCP · Globalion",
     description:
-      "Upload any Word/Excel/PDF/PowerPoint and query it back with page citations. Vision-model extraction handles scans, charts, and tables — nothing gets lost in plain-text stripping. On enable, we provision you a private tenant on docs.globalion.in — your docs are never visible to other paperloft users. First 100 pages free from Paperloft's platform pool; more available on request.",
+      "Upload any Word/Excel/PDF/PowerPoint and query it back with page citations. Vision-model extraction handles scans, charts, and tables — nothing gets lost in plain-text stripping. On enable, we provision you a private tenant on docs.paperloft.uk — your docs are never visible to other paperloft users. First 100 pages free from Paperloft's platform pool; more available on request.",
     price: "100 pages free · overage from Paperloft pool",
     needs: "Google sign-in",
     publisher: "Globalion (Shreyas)",
@@ -79,9 +79,9 @@ const SKILLS: SkillEntry[] = [
     name: "Email (Gmail)",
     category: "External MCP · Globalion",
     description:
-      "Read, search, draft, send, and reply to Gmail from chat. One-off Google sign-in on email.regiq.in grants scope; from then on the assistant can triage your inbox and send on your behalf — always asking you to confirm before actually sending. On enable, we provision you a private tenant on email.regiq.in; your Gmail tokens live only on that server. First 100 emails free from Paperloft's platform pool.",
+      "Read, search, draft, send, and reply to Gmail from chat. One-off Google sign-in on email.paperloft.uk grants scope; from then on the assistant can triage your inbox and send on your behalf — always asking you to confirm before actually sending. On enable, we provision you a private tenant on email.paperloft.uk; your Gmail tokens live only on that server. First 100 emails free from Paperloft's platform pool.",
     price: "100 emails free · overage from Paperloft pool",
-    needs: "Google sign-in on email.regiq.in",
+    needs: "Google sign-in on email.paperloft.uk",
     publisher: "Globalion (Shreyas)",
   },
   {

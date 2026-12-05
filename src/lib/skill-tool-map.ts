@@ -21,7 +21,7 @@ export const SKILL_TOOLS: Record<string, string[]> = {
   projectdoc_mcp: ["projectdoc_generate", "projectdoc_generate_one"],
   video_render_mcp: ["video_plan", "video_render", "video_status"],
   // Docs (docs-mcp) — vector RAG over any uploaded document. Toggling this
-  // on provisions a sub-account on docs.globalion.in via /api/platform/provision-user
+  // on provisions a sub-account on docs.paperloft.uk via /api/platform/provision-user
   // and stores the key in SkillConnection. Every tool call routes through
   // that per-user key so data stays isolated at the docs-mcp DB level.
   docs_mcp: [
@@ -34,8 +34,8 @@ export const SKILL_TOOLS: Record<string, string[]> = {
   ],
   // Email (email-mcp) — read + send Gmail on the user's behalf. Aggregator
   // pattern like docs: paperloft provisions a sub-account on
-  // email.regiq.in and stores the key in SkillConnection. First-time users
-  // must ALSO complete Google OAuth on email.regiq.in itself (grants
+  // email.paperloft.uk and stores the key in SkillConnection. First-time users
+  // must ALSO complete Google OAuth on email.paperloft.uk itself (grants
   // gmail.send + gmail.readonly to their sub-account). The provisioning
   // call handles the paperloft side; the OAuth handoff is one extra click.
   email_mcp: [

@@ -15,7 +15,7 @@
 import { tool } from "ai";
 import { z } from "zod";
 
-const PROJECTDOC_URL = process.env.PROJECTDOC_MCP_URL ?? "https://projectdoc.globalion.in/api/generate";
+const PROJECTDOC_URL = process.env.PROJECTDOC_MCP_URL ?? "https://projectdoc.paperloft.uk/api/generate";
 
 interface GenerateResponse {
   ok?: boolean;

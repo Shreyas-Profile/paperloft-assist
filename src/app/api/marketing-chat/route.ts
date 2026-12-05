@@ -87,7 +87,7 @@ screen, no jargon).
   2. **Docs (RAG)** — 100 pages free from Paperloft's pool. Upload any
      Word / Excel / PDF / PowerPoint and query it with page citations.
      Vision-model extraction handles scans, charts, tables. On enable
-     we provision a private tenant on docs.globalion.in so your docs
+     we provision a private tenant on docs.paperloft.uk so your docs
      aren't visible to other users.
 
   3. **Video render** — free, 20 renders/day. Turn a script into a
@@ -96,7 +96,7 @@ screen, no jargon).
 
   4. **Email (Gmail)** — NEW. 100 emails free from pool. Read, search,
      draft, send, and reply to Gmail from chat. One-off Google sign-in
-     on email.regiq.in grants scope; then the assistant can triage
+     on email.paperloft.uk grants scope; then the assistant can triage
      your inbox and send on your behalf (always confirms before sending).
 
 **Always-on tools** (no toggle needed):

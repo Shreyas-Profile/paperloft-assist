@@ -13,7 +13,7 @@
 import { tool } from "ai";
 import { z } from "zod";
 
-const BROWSER_MCP_URL = process.env.BROWSER_MCP_URL ?? "https://browser.regiq.in/api/mcp";
+const BROWSER_MCP_URL = process.env.BROWSER_MCP_URL ?? "https://browser.paperloft.uk/api/mcp";
 const BROWSER_MCP_KEY = process.env.BROWSER_MCP_KEY;
 
 interface McpResult {
